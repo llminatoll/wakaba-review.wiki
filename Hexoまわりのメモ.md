@@ -30,3 +30,7 @@ http://localhost:4000/atom.xml
 
 参考：
 http://qiita.com/f_prg/items/c5a465c79a9980b98495
+
+## OGP
+テーマの中の_config.ymlに書けばOK
+https://hexo.io/docs/helpers.html#open-graph
